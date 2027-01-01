@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>dharansahar</title>
+    <meta name="description" content="Just a normal developer who loves coding.">
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f1f4ef;
+        --ink: #17352b;
+        --muted: #4b6459;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #10231d;
+          --ink: #e6efe8;
+          --muted: #a3b8ad;
+        }
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        box-sizing: border-box;
+        padding: clamp(1.5rem, 6vw, 5rem);
+        display: flex;
+        align-items: flex-end;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: ui-sans-serif, system-ui, sans-serif;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 12.5vw, 10rem);
+        font-weight: 800;
+        line-height: 1;
+        letter-spacing: -0.04em;
+      }
+
+      p {
+        margin: 1.25rem 0 0;
+        color: var(--muted);
+        font-size: clamp(1.125rem, 2.5vw, 1.625rem);
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>dharansahar</h1>
+      <p>Just a normal developer who loves coding.</p>
+    </main>
+  </body>
+</html>
